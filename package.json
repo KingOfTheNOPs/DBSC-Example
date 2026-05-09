@@ -1,0 +1,12 @@
+{
+  "name": "dbsc-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone Device Bound Session Credentials example web app.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

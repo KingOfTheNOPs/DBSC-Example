@@ -119,6 +119,14 @@ dist
 # Firebase cache directory
 .firebase/
 
+# DBSC POC runtime files
+certs/
+screenshot.png
+server.out.log
+server.err.log
+edge-dbsc-profile/
+chrome-dbsc-profile/
+
 # TernJS port file
 .tern-port
 
